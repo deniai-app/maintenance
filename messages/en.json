@@ -1,0 +1,12 @@
+{
+  "underMaintenance": {
+    "title": "Scheduled Maintenance",
+    "message": "Deni AI is currently undergoing scheduled maintenance. We'll be back shortly. Check the status page for live updates.",
+    "alert": {
+      "title": "Still seeing this page?",
+      "message": "If maintenance has ended and this page persists, try a hard refresh to clear cached content."
+    },
+    "status": "View Status",
+    "home": "Go to Homepage"
+  }
+}
